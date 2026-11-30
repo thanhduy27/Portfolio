@@ -1,0 +1,72 @@
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@-webkit-keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes move-left {
+    to {
+        transform: translateX(calc(-100% - 12px));
+    }
+}
+
+@-webkit-keyframes move-left {
+    to {
+        transform: translateX(calc(-100% - 12px));
+    }
+}
+
+@keyframes move-right {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(calc(0% + 12px));
+    }
+}
+
+@-webkit-keyframes move-right {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(calc(0% + 12px));
+    }
+}
+
+/* 
+float (dòng 1–27):
+Dùng cho 2 ảnh ở about-me.css. Từ 0% (translateY(0)) → 50% nhích lên 20px (translateY(-20px)) → 100% quay lại 0, tạo hiệu ứng lơ lửng lên xuống.
+  
+move-left (dòng 29–39):
+Dịch mỗi .icon-list sang trái đúng bằng chiều rộng của nó cộng thêm gap: 12px (translateX(calc(-100% - 12px))). Khi .icon-list thứ 1 vừa trượt hết sang trái, .icon-list thứ 2 vừa khớp vào đúng vị trí ban đầu của nó nên vòng lặp nối tiếp nhau mượt mà.
+
+move-right (dòng 41–59):
+Bắt đầu từ translateX(-100%) (lệch sẵn sang trái) và chạy sang phải tới translateX(calc(0% + 12px)), tạo chuyển động ngược chiều (trái → phải) so với hàng 1.
+
+Các khối @-webkit-keyframes:
+Là bản sao có tiền tố -webkit- của float, move-left, move-right để hỗ trợ các trình duyệt/phiên bản WebKit cũ. */
